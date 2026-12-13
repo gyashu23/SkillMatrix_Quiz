@@ -1,5 +1,3 @@
-# ApexPlanet-Task3
-
 SkillMatrix is a responsive quiz web application built using HTML, CSS, and JavaScript. It provides an engaging quiz experience with dynamic features while demonstrating responsive web design and Random Joke API integration.
 
 ## Features
